@@ -12,8 +12,20 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a, b):
+
+  print(a % b)
+
+
+a = int(input("Enter first integer: "))
+
+b = int(input("Enter second integer: "))
+
+result(a, b)
 
 ## Output
 
+<img width="405" height="172" alt="Screenshot 2026-12-20 223619" src="https://github.com/user-attachments/assets/a176ba0c-2377-447c-a9ec-23df09cdea99" />
+
 ## Result
+The Python program computes and displays the remainder (`a % b`) of dividing two user-entered integers using the `result` function (for example, `1`).
